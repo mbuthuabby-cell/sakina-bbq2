@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Sakina's BBQ Karen</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .gallery-item {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 4px;
+            transition: transform 0.5s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo"><img src="logo.png" alt="Sakina's BBQ"></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contacts</a></li>
+        </ul>
+    </nav>
+
+    <section class="section">
+        <h1 class="section-title">Gallery</h1>
+        <div class="gallery-grid">
+            <img src="image-13.jpg" alt="Grilled T-bone steak with chips" class="gallery-item">
+            <img src="image-11.jpg" alt="Seekh kebabs on the grill" class="gallery-item">
+            <img src="image-32.jpg" alt="Butter chicken karahi" class="gallery-item">
+            <img src="image-14.jpg" alt="Indian thali platter" class="gallery-item">
+            <img src="image-30.jpg" alt="Tandoori fish on a bed of salad" class="gallery-item">
+            <img src="image-25.jpg" alt="Loaded BBQ pizza" class="gallery-item">
+            <img src="image-26.jpg" alt="Lamb chops with roast vegetables" class="gallery-item">
+            <img src="image-10.jpg" alt="Grilled prawns" class="gallery-item">
+            <img src="image-2.jpg" alt="Onion bhaji starter" class="gallery-item">
+            <img src="image-27.jpg" alt="Waffle with fresh fruit and ice cream" class="gallery-item">
+            <img src="image-16.jpg" alt="Chocolate layer cake" class="gallery-item">
+            <img src="image-23.jpg" alt="Panna cotta dessert" class="gallery-item">
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Sakina's BBQ</h4>
+                <p>Where Indian flavour meets world-class fire. A premium grill house in the heart of Karen.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Visit Us</h4>
+                <p>Kipevu Link, Nairobi</p>
+                <p>Phone: 0794 515253</p>
+            </div>
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <p>Open daily, closes 10 pm</p>
+                <p>Ksh 500 – 1,000 per person</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="about.html">About</a></p>
+                <p><a href="gallery.html">Gallery</a></p>
+                <p><a href="contact.html">Contacts</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Sakina's BBQ Karen. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
